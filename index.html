@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Conditional Statements - Demo</title>
+<style>
+    body {
+        font-family: system-ui, Segoe UI, Roboto, Arial;
+        margin: 20px
+    }
+
+    section {
+        margin-bottom: 18px;
+        padding: 12px;
+        border: 1px solid #ddd;
+        border-radius: 6px
+    }
+
+    label {
+        display: block;
+        margin: 6px 0 2px
+    }
+
+    input,
+    select,
+    button,
+    textarea {
+        padding: 6px;
+        margin-right: 6px
+    }
+
+    .out {
+        display: block;
+        margin-top: 8px;
+        color: #064
+    }
+
+    .err {
+        color: #a00
+    }
+</style>
+</head>
+<body>
+<h2>Conditional Statements — interactive examples</h2>
+<section id="addr">
+    <strong>1. Lowercase address (on submit)</strong>
+    <form id="addrForm">
+        <label>Address:</label>
+        <input id="addrIn" type="text" placeholder="Enter address" />
+        <button type="submit">Lowercase & show</button>
+        <span id="addrOut" class="out"></span>
+    </form>
+</section>
+
+<section id="spaces">
+    <strong>2. Remove extra spaces</strong>
+    <label>Essay / Text:</label>
+    <textarea id="spacesIn" rows="3" cols="50" placeholder="Text with    extra   spaces"></textarea>
+    <button id="spacesBtn">Clean</button>
+    <span id="spacesOut" class="out"></span>
+</section>
+
+<section id="even">
+    <strong>3. Discount for even number of items</strong>
+    <label>Number of items:</label>
+    <input id="evenIn" type="number" min="0" />
+    <button id="evenBtn">Check</button>
+    <span id="evenOut" class="out"></span>
+</section>
+
+<section id="temp">
+    <strong>4. Temperature category</strong>
+    <label>Temperature (°C):</label>
+    <input id="tempIn" type="number" step="0.1" />
+    <button id="tempBtn">Categorize</button>
+    <span id="tempOut" class="out"></span>
+</section>
+
+<section id="bmi">
+    <strong>5. BMI calculator</strong>
+    <label>Weight (kg):</label><input id="w" type="number" step="0.1" />
+    <label>Height (m):</label><input id="h" type="number" step="0.01" />
+    <button id="bmiBtn">Compute BMI</button>
+    <span id="bmiOut" class="out"></span>
+</section>
+
+<section id="username">
+    <strong>6. Username validator (letters, numbers, underscores)</strong>
+    <label>Username:</label>
+    <input id="userIn" type="text" />
+    <button id="userBtn">Validate</button>
+    <span id="userOut" class="out"></span>
+</section>
+
+<section id="luggage">
+    <strong>7. Luggage weight category</strong>
+    <label>Weight (kg):</label>
+    <input id="lugIn" type="number" step="0.1" />
+    <button id="lugBtn">Check</button>
+    <span id="lugOut" class="out"></span>
+</section>
+
+<section id="email">
+    <strong>8. OAU email check</strong>
+    <label>Email:</label>
+    <input id="emailIn" type="email" />
+    <button id="emailBtn">Check</button>
+    <span id="emailOut" class="out"></span>
+</section>
+
+<section id="grade">
+    <strong>9. Grading system (0-100)</strong>
+    <label>Score:</label>
+    <input id="scoreIn" type="number" min="0" max="100" />
+    <button id="scoreBtn">Grade</button>
+    <span id="scoreOut" class="out"></span>
+</section>
+
+<section id="discount">
+    <strong>10. Final price after discount</strong>
+    <label>Amount (₦):</label>
+    <input id="amtIn" type="number" step="0.01" min="0" />
+    <button id="amtBtn">Compute</button>
+    <span id="amtOut" class="out"></span>
+</section>
+
+<section id="jamb">
+    <strong>11. JAMB eligibility by course</strong>
+    <label>Score (0-400):</label>
+    <input id="jambScore" type="number" min="0" max="400" />
+    <label>Course:</label>
+    <select id="jambCourse">
+        <option value="medicine">Medicine</option>
+        <option value="engineering">Engineering</option>
+        <option value="sciences">Sciences</option>
+        <option value="arts">Arts</option>
+    </select>
+    <button id="jambBtn">Check</button>
+    <span id="jambOut" class="out"></span>
+</section>
+
+<section id="inec">
+    <strong>12. INEC voter eligibility (2025)</strong>
+    <label>Birth year:</label>
+    <input id="birthYear" type="number" min="1900" max="2025" placeholder="e.g. 2008" />
+    <button id="inecBtn">Check eligibility</button>
+    <span id="inecOut" class="out"></span>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
